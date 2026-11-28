@@ -40,6 +40,10 @@ const HACK_CHOICES = {
         { name: '2020', value: '2020' },
         { name: '2021', value: '2021' },
     ],
+    'grand-iphone': [
+        { name: 'قراند 5', value: 'grand5' },
+        { name: 'قراند 6', value: 'grand6' },
+    ],
     'pekora-android': [
         { name: '2017 (رسمي)',      value: '2017-official'   },
         { name: '2017 (غير رسمي)', value: '2017-unofficial' },
@@ -96,6 +100,10 @@ const BUTTON_TEXTS = {
         '2020': ['Roblox 2020 Install'],
         '2021': ['Roblox 2021 Install'],
     },
+    'grand-iphone': {
+        'grand5': ['Grand 5 Install'],
+        'grand6': ['Grand 6 Install'],
+    },
     'pekora-android': {
         '2017-official':   ['Roblox 2017 Install (رسمي)'    ],
         '2017-unofficial': ['Roblox 2017 Install (غير رسمي)'],
@@ -121,6 +129,7 @@ const PLATFORM_BTN_CLASS = {
     'android':        'download-btn android-btn"',
     'pc':             'download-btn pc-btn"',
     'pekora-iphone':  'download-btn pekora-iphone-btn"',
+    'grand-iphone':   'download-btn grand-iphone-btn"',
     'pekora-android': 'download-btn pekora-android-btn"',
     'pekora-pc':      'download-btn pc-btn"',
 };
@@ -162,6 +171,8 @@ const ARABIC_TO_VALUE = {
     'اكسينو': 'xeno', 'xeno': 'xeno',
     '2017': '2017', '2018': '2018', '2020': '2020', '2021': '2021',
     '2017-official': '2017-official', '2017-unofficial': '2017-unofficial',
+    'قراند 5': 'grand5', 'grand 5': 'grand5', 'grand5': 'grand5',
+    'قراند 6': 'grand6', 'grand 6': 'grand6', 'grand6': 'grand6',
 };
 
 /**
