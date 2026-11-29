@@ -235,6 +235,11 @@
                         <i class="fas fa-download"></i> Grand 5 Install
                     </a>
                 </div>
+                <div style="margin-top:10px;">
+                    <a href="#" class="social-btn discord-btn" onclick="event.preventDefault(); showDiscordNotice('grand-guide');" draggable="false">
+                        <i class="fab fa-discord"></i> شرح التحميل
+                    </a>
+                </div>
             </div>
         </div>
 
@@ -253,21 +258,25 @@
                         <i class="fas fa-download"></i> Grand 6 Install
                     </a>
                 </div>
+                <div style="margin-top:10px;">
+                    <a href="#" class="social-btn discord-btn" onclick="event.preventDefault(); showDiscordNotice('grand-guide');" draggable="false">
+                        <i class="fab fa-discord"></i> شرح التحميل
+                    </a>
+                </div>
             </div>
         </div>
 
         <div class="delta-content">
             <div class="info-box" style="text-align: center;">
                 <h2>شرح تحميل قراند</h2>
-                <p class="welcome-text">لشرح طريقة تحميل ملفات اللعبة، اختر النسخة التي تريدها وسيتم تحويلك إلى سيرفر الديسكورد.</p>
-                <div class="social-links">
-                    <a href="https://discord.gg/rtxtop1" target="_blank" rel="noopener noreferrer" class="social-btn discord-btn" draggable="false">
-                        <i class="fab fa-discord"></i> قراند 5 — شرح كيفية تحميل ملفات اللعبة
-                    </a>
-                    <a href="https://discord.gg/rtxtop1" target="_blank" rel="noopener noreferrer" class="social-btn discord-btn" draggable="false">
-                        <i class="fab fa-discord"></i> قراند 6 — شرح كيفية تحميل ملفات اللعبة
-                    </a>
-                </div>
+                <ul style="display: inline-block; text-align: right;">
+                    <li>اضغط زر تحميل قراند 5 أو قراند 6.</li>
+                    <li>إذا ظهر طلب تثبيت، اضغط على تثبيت وانتظر اكتمال التثبيت.</li>
+                    <li>افتح الإعدادات &gt; عام &gt; VPN وإدارة الجهاز.</li>
+                    <li>اختر ملف المطوّر ثم اضغط توثيق أو الوثوق بالتطبيق.</li>
+                    <li>إذا طلب منك تفعيل VPN، فعّله ثم ارجع وافتح اللعبة.</li>
+                    <li>افتح قراند واستمتع باللعب.</li>
+                </ul>
             </div>
         </div>
 
@@ -1197,6 +1206,9 @@
         if (type === 'support') {
             title.textContent = 'الدعم الفني';
             text.textContent = 'إذا تحتاج مساعدة، خش سيرفرنا ديسكورد وهناك دعم فني يساعدك.';
+        } else if (type === 'grand-guide') {
+            title.textContent = 'شرح تحميل قراند';
+            text.textContent = 'الشرح موجود داخل سيرفرنا ديسكورد، اضغط الزر بالأسفل للدخول.';
         } else {
             title.textContent = 'هذا الخيار لا يعمل حالياً';
             text.textContent = 'إذا كنت تبيه، خش سيرفرنا ديسكورد، وإذا صار أي تحديث بننزله هنا أول بأول.';
