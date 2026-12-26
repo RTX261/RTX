@@ -297,7 +297,7 @@ h1 {
 }
 
 .info-box li::before {
-  content: '✦';
+  content: 'â¦';
   color: var(--primary);
   margin-left: 15px;
 }
@@ -615,17 +615,6 @@ h1 {
   box-shadow: 0 10px 25px rgba(138, 43, 226, 0.4);
 }
 
-.chooser-pekora {
-  background: linear-gradient(135deg, rgba(255, 152, 0, 0.18), rgba(230, 81, 0, 0.25));
-  border-color: rgba(255, 152, 0, 0.4);
-}
-
-.chooser-pekora:hover {
-  background: linear-gradient(135deg, rgba(255, 152, 0, 0.4), rgba(230, 81, 0, 0.5));
-  transform: translateY(-4px);
-  box-shadow: 0 10px 25px rgba(255, 152, 0, 0.4);
-}
-
 .chooser-certificates {
   background: linear-gradient(135deg, rgba(192, 38, 130, 0.2), rgba(112, 26, 85, 0.3));
   border-color: rgba(244, 114, 182, 0.4);
@@ -677,53 +666,6 @@ h1 {
   .chooser-content h3 { font-size: 1.2rem; }
 }
 
-/* Pekora pages */
-.pekora-iphone-btn {
-  background: linear-gradient(135deg, #9933ff, #4b0082) !important;
-  box-shadow: 0 10px 20px rgba(138, 43, 226, 0.4) !important;
-}
-
-.pekora-android-btn {
-  background: linear-gradient(135deg, #ff4d4d, #b30000) !important;
-  box-shadow: 0 10px 20px rgba(211, 47, 47, 0.4) !important;
-}
-
-#pekora-iphone {
-  background: linear-gradient(-45deg, #1a0033, #2e004a, #4b0082, #0d001a) !important;
-  background-size: 400% 400% !important;
-  animation: gradientBG 15s ease infinite !important;
-}
-
-#pekora-android {
-  background: linear-gradient(-45deg, #2c0000, #4a0000, #800000, #1a0000) !important;
-  background-size: 400% 400% !important;
-  animation: gradientBG 15s ease infinite !important;
-}
-
-#pekora-pc {
-  background: linear-gradient(-45deg, #001f3f, #003366, #004080, #000a1a) !important;
-  background-size: 400% 400% !important;
-  animation: gradientBG 15s ease infinite !important;
-}
-
-.pekora-iphone-page .delta-content {
-  background: rgba(138, 43, 226, 0.05) !important;
-  border: 1px solid rgba(138, 43, 226, 0.2) !important;
-  backdrop-filter: blur(15px);
-}
-
-.pekora-android-page .delta-content {
-  background: rgba(255, 0, 0, 0.05) !important;
-  border: 1px solid rgba(255, 0, 0, 0.2) !important;
-  backdrop-filter: blur(15px);
-}
-
-.pekora-pc-page .delta-content {
-  background: rgba(0, 102, 255, 0.05) !important;
-  border: 1px solid rgba(0, 102, 255, 0.2) !important;
-  backdrop-filter: blur(15px);
-}
-
 .unofficial-tag {
   display: inline-block;
   background: linear-gradient(135deg, #ff9800, #e65100);
@@ -754,7 +696,7 @@ h1 {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 8px 30px;  /* تم التعديل هنا: 12px -> 8px */
+  padding: 8px 30px;  /* ØªÙ Ø§ÙØªØ¹Ø¯ÙÙ ÙÙØ§: 12px -> 8px */
   border-radius: 50px;
   font-family: 'Cairo', 'Tajawal', sans-serif;
   font-weight: 700;
@@ -1057,3 +999,12 @@ h1 {
     display: none;
   }
 }
+
+/* Rokori */
+.rokori-page { background: linear-gradient(-45deg, #050b33, #13247a, #2f54fa, #070d2b) !important; background-size: 400% 400% !important; animation: gradientBG 15s ease infinite !important; }
+.rokori-page .delta-content { background: rgba(47, 84, 250, 0.12) !important; border: 1px solid rgba(255, 255, 255, 0.25) !important; }
+.rokori-page h2, .rokori-page .highlight { color: #fff !important; }
+.rokori-iphone-btn, .rokori-android-btn, .rokori-pc-btn { background: linear-gradient(135deg, #2f54fa, #1c34b8) !important; border: 2px solid #fff !important; box-shadow: 0 10px 20px rgba(47, 84, 250, 0.45) !important; }
+.rokori-logo { border-radius: 22% !important; }
+.chooser-rokori { background: linear-gradient(135deg, #2f54fa, #1c34b8); border-color: #fff; }
+.chooser-rokori:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(47, 84, 250, 0.5); }
